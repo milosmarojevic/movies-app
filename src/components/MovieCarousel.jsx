@@ -35,8 +35,16 @@ const MovieCarousel = ({
               setIsOpenModal(true);
             }}>
             <div className="carousel-card-text">
-              <p className="carousel-card-movie-title">
-                {title.replace("The", "")}
+              <p
+                className="carousel-card-movie-title"
+                style={{ textTransform: "capitalize" }}>
+                {title.length > 20
+                  ? title
+                      .replace("The", "")
+                      .toLowerCase()
+                      .substring(0, title.substring(0, 20).lastIndexOf(" ")) +
+                    "..."
+                  : title.replace("The", "").toLowerCase()}
               </p>
               <span className="hero-movie-rating carousel-rating">
                 <FaStar />{" "}

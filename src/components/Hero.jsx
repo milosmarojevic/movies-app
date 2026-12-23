@@ -110,7 +110,7 @@ const Hero = ({
                     {new Date(release_date).getFullYear()}
                   </span>
                 </div>
-                <p className="hero-movie-title">{title}</p>
+                <p className="hero-movie-title">{title.toLowerCase()}</p>
                 <p className="hero-movie-description">
                   {overview.substring(
                     0,
