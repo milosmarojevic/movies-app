@@ -125,11 +125,7 @@ transparent 50%
               ),url(${modalData.backdrop_path})`,
             }}>
             <div className="modal-title-metrics-part">
-              <p className="modal-title">
-                {modalData.title.length > 24
-                  ? modalData.title.substring(0, 24) + "..."
-                  : modalData.title}
-              </p>
+              <p className="modal-title">{modalData.title.toLowerCase()}</p>
               <div className="modal-metrics">
                 <span className="modal-year">{modalData.year}</span>•
                 <span className="modal-genre">{modalData.category}</span>•

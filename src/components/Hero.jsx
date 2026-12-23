@@ -110,7 +110,14 @@ const Hero = ({
                     {new Date(release_date).getFullYear()}
                   </span>
                 </div>
-                <p className="hero-movie-title">{title.toLowerCase()}</p>
+                <p className="hero-movie-title">
+                  {title.length > 25
+                    ? title
+                        .toLowerCase()
+                        .substring(0, title.substring(0, 25).lastIndexOf(" ")) +
+                      "..."
+                    : title.toLowerCase()}
+                </p>
                 <p className="hero-movie-description">
                   {overview.substring(
                     0,

@@ -416,7 +416,7 @@ MODAL WINDOW
 
   .rating-description-btns {
     width: 60%;
-    padding-top: 15rem;
+    padding-top: 18rem;
     display: flex;
     flex-direction: column;
     gap: 2rem;
@@ -431,6 +431,7 @@ MODAL WINDOW
 
   .modal-title {
     font-size: 5rem;
+    height: 15rem;
   }
 
   .modal-metrics {
