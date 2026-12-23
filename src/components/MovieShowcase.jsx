@@ -74,8 +74,10 @@ const MovieShowcase = ({
                 setIsOpenModal(true);
               }}>
               <div className="showcase-card-text">
-                <p className="  showcase-card-movie-title">
-                  {movie.title.replace("The", "")}
+                <p
+                  className="  showcase-card-movie-title"
+                  style={{ textTransform: "capitalize" }}>
+                  {movie.title.replace("The", "").toLowerCase()}
                 </p>
                 <span className="showcase-rating">
                   <FaStar /> {Number(movie.vote_average.toFixed(1))}
