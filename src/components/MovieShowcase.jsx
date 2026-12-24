@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useRef } from "react";
 import { IMAGE_BASE_URL } from "../data";
 import { FaStar } from "react-icons/fa6";
 import { FaPlay } from "react-icons/fa";

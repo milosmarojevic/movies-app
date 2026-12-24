@@ -1,5 +1,3 @@
-import { useState } from "react";
-import { featuredMovies } from "../data";
 import { IMAGE_BASE_URL } from "../data";
 import { FaStar } from "react-icons/fa6";
 import { MdExpandMore } from "react-icons/md";
